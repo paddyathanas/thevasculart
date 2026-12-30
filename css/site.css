@@ -158,6 +158,12 @@ canvas.drag{cursor:grabbing!important}
 /* the doctor: the whole photo, 4:3 like every other, with the text level beside it and the facts across the full width */
 .doc{display:grid;gap:var(--gap)}
 .doc .facts{margin-top:var(--gap)}
+/* symptoms: each one leads to its condition */
+.sym{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--gap);border-top:1px solid var(--line)}
+.sym a{display:grid;gap:.15rem;padding-block:1rem;min-height:3.5rem;border-bottom:1px solid var(--line);text-decoration:none}
+.sym a:hover .soft{text-decoration:underline}
+.alert{margin-top:2rem;font-weight:600}
+@media(max-width:47.99rem){.sym{grid-template-columns:minmax(0,1fr)}}
 /* questions */
 .faq{display:grid;grid-template-columns:17rem minmax(0,1fr);gap:clamp(1.5rem,5vw,5rem);align-items:start}
 .tabs{display:grid}

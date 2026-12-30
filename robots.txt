@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://thevasculart.com/sitemap.xml
+Sitemap: https://www.thevasculart.com/sitemap.xml
